@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ironlight Games</title>
+<meta name="description" content="Ironlight Games is an independent studio making fast, fun games you can play anywhere.">
+<meta property="og:title" content="Ironlight Games">
+<meta property="og:description" content="Independent studio making fast, fun games you can play anywhere.">
+<meta property="og:image" content="fury.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2315171c'/%3E%3Cpath d='M20 14h9v36h-9z' fill='%23f3f0e9'/%3E%3Cpath d='M35 50 47 14h6L41 50z' fill='%23ffb020'/%3E%3Cpath d='M35 50 47 14h-4L31 50z' fill='%232b47ff'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav id="nav"><div class="wrap">
+ <a class="brand" href="#top"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2315171c'/%3E%3Cpath d='M20 14h9v36h-9z' fill='%23f3f0e9'/%3E%3Cpath d='M35 50 47 14h6L41 50z' fill='%23ffb020'/%3E%3Cpath d='M35 50 47 14h-4L31 50z' fill='%232b47ff'/%3E%3C/svg%3E" alt="" width="30" height="30">Ironlight</a>
+ <ul><li><a href="#games">Games</a></li><li><a href="#about">About</a></li><li class="h"><a href="#contact">Contact</a></li></ul>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+ <div class="eyebrow"><i></i>Independent game studio</div>
+ <h1>Games built to <em>grab you</em> fast.</h1>
+ <p>Ironlight Games makes quick-to-learn, hard-to-put-down games that run right in your browser and on your phone. No downloads to wait on, just tap and play.</p>
+ <div class="cta"><a class="btn p" href="#games">See our games →</a><a class="btn g" href="#about">About the studio</a></div>
+</div></header>
+
+<section id="games"><div class="wrap">
+ <div class="sh"><h2>Games</h2><span>Released &amp; in the works</span></div>
+ <article class="game">
+  <div class="shot" style="background-image:url(fury.jpg)" role="img" aria-label="Wasteland Fury screenshot"><b>Out now</b></div>
+  <div class="info">
+   <h3>Wasteland Fury</h3>
+   <div class="tags"><span>Vehicle combat</span><span>Online multiplayer</span><span>Free to play</span></div>
+   <p>Build a war rig, bolt on weapons and armor, and battle other drivers across the wasteland. Upgrade your ride, climb the season pass and play with friends, right in your browser.</p>
+   <a class="btn p" href="GAME-LINK-HERE">Play free →</a>
+  </div>
+ </article>
+ <div class="soon"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="32" height="32" rx="9" stroke-dasharray="4 4"/><path d="M20 13v14M13 20h14"/></svg><div><b>Next game</b>Something new is on the workbench. Check back soon.</div></div>
+</div></section>
+
+<section id="about"><div class="wrap">
+ <div class="sh"><h2>About</h2></div>
+ <div class="about">
+  <p class="big">We're a small, independent studio that cares about one thing: games that feel <em>great in the first minute</em> and keep you coming back.</p>
+  <div class="vals">
+   <div><b>Play anywhere</b><p>Our games run in the browser on phones, tablets and computers. No install needed.</p></div>
+   <div><b>Fair to play</b><p>Free to start, with optional extras. Skill and time always count.</p></div>
+   <div><b>Always improving</b><p>We update often with new content, seasons and fixes based on what players tell us.</p></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="c" id="contact"><div class="wrap">
+ <div class="contact">
+  <div><h2>Questions, ideas or bug reports?</h2><p>We read every message.</p></div>
+  <a class="btn" href="mailto:EMAIL-HERE">Email us</a>
+ </div>
+</div></section>
+
+<footer><div class="wrap">
+ <span>© <span id="yr">2026</span> Ironlight Games</span>
+ <span><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></span>
+</div></footer>
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+const n=document.getElementById('nav');addEventListener('scroll',()=>n.classList.toggle('s',scrollY>8),{passive:true});
+</script>
+</body>
+</html>
